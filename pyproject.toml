@@ -3,7 +3,7 @@
 
 [project]
 name = "python-project-template"
-version = "3.0.0"
+version = "3.0.1"
 description = "A Copier template for modern Python projects"
 authors = [
   { name = "Inokufu", email = "contact@inokufu.com" }
@@ -16,7 +16,7 @@ dependencies = []
 [dependency-groups]
 dev = [
     "copier>=9.19.1,<10.0.0",
-    "prek>=0.5.11,<0.6.0",
+    "prek>=0.6.0,<0.7.0",
     "pytest>=9.2.0,<10.0.0",
     "pyyaml>=6.0.4,<7.0.0",
     "ruff>=0.17.6,<0.18.0",
